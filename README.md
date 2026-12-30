@@ -1,3 +1,4 @@
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/k4voom/poltava-model?utm_source=readme&utm_medium=badge)
 # Математична модель Полтавської битви (1709)
 
 Науково-дослідницька робота (МАН): модель битви на основі закону квадратів Ланчестера, калібрування за історичними даними та оцінка невизначеності методом Монте-Карло.
